@@ -16,4 +16,4 @@ All team members will continue fleshing out user stories and tasks so that the d
 ### Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?
 We don't see any impediments that would prevent Sprint 1 from being completed on time. We had a moment of uncertainty in the middle of the sprint regarding the vision of the product. We were able to move past it by discussing it during our meetings.
 
-[[project-files/daily-scrum-evidence.PNG]]
+![](https://github.com/WariDub/party-up/blob/main/project-files/daily-scrum-evidence.PNG)
