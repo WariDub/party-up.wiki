@@ -5,10 +5,10 @@
 
 ## Daily scrums
 ### What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal?
-Ward Williams: Configured GitHub repo, Jira board and invited team members to both tools. Organized scrum meetings. Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.
-Michael Vanderbilt: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.
-Justin Ross: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.
-Yoan Dubuc: Created UI mockups. Created user stories. Provided insight and resources during meetings that lead to the decision of the product's vision.
+Ward Williams: Configured GitHub repo, Jira board and invited team members to both tools. Organized scrum meetings. Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
+Michael Vanderbilt: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
+Justin Ross: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
+Yoan Dubuc: Created UI mockups. Created user stories. Provided insight and resources during meetings that lead to the decision of the product's vision.\
 
 ### What will you do in the next 24 hours to help the Development Team meet the Sprint Goal?
 All team members will continue fleshing out user stories and tasks so that the development of the product can be clearer. Once the tasks have been created, the team will delegate the tasks during our next meeting so that we can begin working on Sprint 2.
