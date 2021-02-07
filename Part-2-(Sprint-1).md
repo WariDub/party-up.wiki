@@ -8,7 +8,7 @@
 Ward Williams: Configured GitHub repo, Jira board and invited team members to both tools. Organized scrum meetings. Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
 Michael Vanderbilt: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
 Justin Ross: Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
-Yoan Dubuc: Created UI mockups. Created user stories. Provided insight and resources during meetings that lead to the decision of the product's vision.\
+Yoan Dubuc: Created UI mockups. Created user stories. Provided insight and resources during meetings that lead to the decision of the product's vision.
 
 ### What will you do in the next 24 hours to help the Development Team meet the Sprint Goal?
 All team members will continue fleshing out user stories and tasks so that the development of the product can be clearer. Once the tasks have been created, the team will delegate the tasks during our next meeting so that we can begin working on Sprint 2.
@@ -16,4 +16,15 @@ All team members will continue fleshing out user stories and tasks so that the d
 ### Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?
 We don't see any impediments that would prevent Sprint 1 from being completed on time. We had a moment of uncertainty in the middle of the sprint regarding the vision of the product. We were able to move past it by discussing it during our meetings.
 
+### Scrum evidence
 ![](https://github.com/WariDub/party-up/blob/main/project-files/daily-scrum-evidence.PNG)
+
+### User stories
+![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-1.PNG)
+![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-2.PNG)
+![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-3.PNG)
+
+### UI mockups
+![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-home.png)
+![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-questions.png)
+![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-matchmake.png)
