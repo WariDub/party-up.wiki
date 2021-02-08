@@ -1,7 +1,5 @@
-## Story points forecast
-
-
-## Jira link
+## Jira
+![](https://github.com/WariDub/party-up/blob/main/project-files/jira-board-backlog.PNG)
 
 ## Daily scrums
 ### What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal?
