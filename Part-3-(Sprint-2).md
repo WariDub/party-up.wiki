@@ -1,15 +1,35 @@
 ## Jira
-todo: add picture of jira
+![](https://github.com/WariDub/party-up/blob/main/project-files/Screen%20Shot%202021-02-28%20at%2022.52.23.png)
 
 ## Daily scrums
-### What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal?
-todo: write contributions
-
-### What will you do in the next 24 hours to help the Development Team meet the Sprint Goal?
-todo: 
-
-### Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?
-todo: 
-
-### Scrum evidence
-todo: add scrum meeting screenshots
+Yoan Dubuc:
+  What did you accomplish yesterday?
+      Finished sprint 1 and discussed progress with group members in meeting, delegated tasks in Jira.
+  What do you plan on doing today?
+      Configure the backend structure in the git repository so we can get it connected to a database and start creating user accounts.
+  Do you have any obstacles?
+      One obstacle that will need to be addressed is deciding the best way to host the frontend and backend so that it is publicly accessible.
+      
+Michael Vanderbilt:
+  What did you accomplish yesterday?  
+      Researched React and purchased a website
+  What do you plan on doing today?
+      Installed a virtual ubuntu machine onto my laptop to simulate the ubuntu virtual private server that I purchased.
+  Do you have any obstacles? 
+      I am attempting to download party-up from git and run in the virtual machine on my laptop and i am running into difficulties. npm cannot locate the scripts in the package.json file. Will attempt to create a test app and see what happens
+      
+Ward Williams:
+  What did you accomplish yesterday?
+      I researched cookies in REACT.
+  What do you plan on doing today?
+      Today I plan to fix some things in Jira to better adapt to our workflow.
+  Do you have any obstacles?
+      No, not at this time.
+      
+Justin Ross:
+  What did you accomplish yesterday?
+      I researched how to create the front end of a project using REACT.
+  What do you plan on doing today?
+      To research further, and learn, how to create a search bar in REACT for the project.
+  Do you have any obstacles?
+      My power has been going out due to weather, and I am not expereince in REACT so there is a bit of a learning curve there.
