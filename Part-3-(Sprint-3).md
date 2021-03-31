@@ -1,3 +1,3 @@
-#Jira
+# Jira
 
-#Scrum meetings
+# Scrum meetings
