@@ -28,7 +28,7 @@ We don't see any impediments that would prevent Sprint 1 from being completed on
 ![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-matchmake.png)
 
 ### Code Mobbing
-
+![](https://github.com/WariDub/party-up/blob/main/project-files/2021-04-05.png)
 ### Sprint Review
 
 
