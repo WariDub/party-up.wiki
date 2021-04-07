@@ -29,7 +29,7 @@ Visit the [Party-up Jira Page](https://wardwilliams.atlassian.net/secure/RapidBo
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-3.PNG)
 
 ## User Stories -> Tasks
-Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx), or look at the Jira Page
+Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx), or look at the [Party-up Jira Page](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=WSE&view=detail&selectedIssue=WSE-30&atlOrigin=eyJpIjoiOTU2NjU4YWMwZWE3NDFjN2E2NmNiOTk0ZmQyOWRiYTEiLCJwIjoiaiJ9) Page
 
 ### UI mockups
 ![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-home.png)
