@@ -23,7 +23,7 @@ We don't see any impediments that would prevent Sprint 1 from being completed on
 ## KanBan Board via Jira
 Visit the [Party-up Jira Page](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=WSE&view=detail&selectedIssue=WSE-30&atlOrigin=eyJpIjoiOTU2NjU4YWMwZWE3NDFjN2E2NmNiOTk0ZmQyOWRiYTEiLCJwIjoiaiJ9) to see the KanBan board with User Stories, as well as tasks listed.
 
-### User stories
+## User stories
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-1.PNG)
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-2.PNG)
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-3.PNG)
