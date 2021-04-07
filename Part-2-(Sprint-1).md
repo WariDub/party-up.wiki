@@ -25,6 +25,11 @@ We don't see any impediments that would prevent Sprint 1 from being completed on
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-2.PNG)
 ![](https://github.com/WariDub/party-up/blob/main/project-files/user-story-3.PNG)
 
+## User Stories -> Tasks
+Go to the Backlog tab on the spreadsheet, or look at the Jira Page
+[Project Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx)
+
+
 ### UI mockups
 ![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-home.png)
 ![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-questions.png)
