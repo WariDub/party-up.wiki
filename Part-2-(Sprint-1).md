@@ -1,6 +1,9 @@
 ## Jira
 ![](https://github.com/WariDub/party-up/blob/main/project-files/jira-board-backlog.PNG)
 
+## Forecast
+[Sprint 1 Forecast Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx)
+
 ## Daily scrums
 ### What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal?
 Ward Williams: Configured GitHub repo, Jira board and invited team members to both tools. Organized scrum meetings. Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
