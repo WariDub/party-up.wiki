@@ -42,6 +42,11 @@ Justin Ross:
 ## Sprint Backlog
 Our Jira Sprint Backlog can be found [here.](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?projectKey=WSE&rapidView=3&view=planning.nodetail&atlOrigin=eyJpIjoiMGYwY2QwZTRkMTY5NGI2YjhmMjRjNzljYTBkNWE3OWEiLCJwIjoiaiJ9). You can also see the same backlog in any of our sprint spreadsheets, which can be found [here.](https://github.com/WariDub/party-up/tree/main/project-files).
 
+## Code MOB
+![](https://github.com/WariDub/party-up/blob/main/project-files/Sprint2.CodeMOB.png)
+
+For this code MOB we mostly worked on getting the various API's connected, and looked @ working with Jest and Element.
+
 
 
 ## Continuous Integration System
