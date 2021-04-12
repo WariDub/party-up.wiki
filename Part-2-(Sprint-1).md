@@ -45,6 +45,7 @@ Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/pa
 
 ## Burndown Chart for Sprint 1
 ![](https://github.com/WariDub/party-up/blob/main/project-files/BurndownChart.png)
+This chart can also be found in the [EOS Review](https://github.com/WariDub/party-up/blob/main/project-files/BurndownChart.png), under the sprint review tab for sprint 1.
 
 ## Sprint Review
 Our end of sprint review can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review-Sprint1.xlsx) This contains the burndown chart above, the meeting notes embedded into it, as well as the forecast.
