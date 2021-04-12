@@ -43,8 +43,11 @@ Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/pa
 ## Code Mobbing
 ![](https://github.com/WariDub/party-up/blob/main/project-files/2021-04-05.png)
 
-## Sprint Review
+## Burndown Chart for Sprint 1
+![](https://github.com/WariDub/party-up/blob/main/project-files/BurndownChart.png)
 
+## Sprint Review
+Our end of sprint review can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review-Sprint1.xlsx) This contains the burndown chart above, the meeting notes embedded into it, as well as the forecast.
 
 
 
