@@ -47,7 +47,10 @@ Our Jira Sprint Backlog can be found [here.](https://wardwilliams.atlassian.net/
 
 For this code MOB we mostly worked on getting the various API's connected, and looked @ working with Jest and Element.
 
+## Burndown Chart
+![](https://github.com/WariDub/party-up/blob/main/project-files/Burndown.Sprint2.png)
 
+This chart can also be found in the [End of Sprint Review for Sprint 2](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review%20-%20Sprint%202.xlsx).
 
 ## Continuous Integration System
 TODO
