@@ -7,7 +7,7 @@ Our Backlog and Kanban board can be found [here.](https://wardwilliams.atlassian
 ## Forecast
 Our sprint forecast can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%20Forecast%20-%20Sprint%203..xlsx)
 
-We believe that we can finish the project in this amount of time. All of the carried over tasks are great than half way completed, so those three should be easy to knock out. The rest will take some working together on, but we believe it is certainly possible to get it done. We are concerned about the routing however, since we haven't really attempted the routing just yet. We aren't sure how the whole project will do after routing is set up. So that might be something to anticipate causing a little backtracking.
+We believe that we can finish the project in this amount of time. All of the carried over tasks are greater than half way completed, so those three should be easy to knock out. The rest will take some working together on, but we believe it is certainly possible to get it done. We are concerned about the routing however, since we haven't really attempted the routing just yet. We aren't sure how the whole project will do after routing is set up. So that might be something to anticipate causing a little backtracking.
 
 ## Scrum meetings
 ![](https://github.com/WariDub/party-up/blob/main/project-files/SCRUMMeeting.Sprint3.png)
