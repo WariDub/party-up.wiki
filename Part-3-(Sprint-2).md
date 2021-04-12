@@ -1,6 +1,11 @@
 ## Jira
 ![](https://github.com/WariDub/party-up/blob/main/project-files/Screen%20Shot%202021-02-28%20at%2022.52.23.png)
 
+## Forecast
+The forecast for this sprint can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Forecast%20-%20Sprint%202.xlsx) 
+
+We feel this forecast is ambitious, but we think working together we can get most of it done. We have decided to use element and jest as our testing methods for component and integration testing.
+
 ## Daily scrums
 Yoan Dubuc:
   What did you accomplish yesterday?
