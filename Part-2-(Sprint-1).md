@@ -4,6 +4,8 @@
 ## Forecast
 [Sprint 1 Forecast Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx)
 
+The reasoning behind our forecast, and low expected user story completion total, is largely due to the additional planning that we still have to do. We anticipate creating more tasks, and changes along the way. With the planning portion still taking a bit of time with this sprint we believe we can get 3 Tasks completed totaling 5.5 User Story Points. We approached it this way so everyone has a task, while 3 are working on tasks the other will be working to prepare the database. 
+
 ## Daily scrums
 ### What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal?
 Ward Williams: Configured GitHub repo, Jira board and invited team members to both tools. Organized scrum meetings. Provided insight and resources during meetings that lead to the decision of the product's vision. Helped in breaking down tasks of user stories.\
