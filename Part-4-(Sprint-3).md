@@ -2,7 +2,7 @@
 ### Include screenshot of jira board
 
 # Scrum meetings
-### General information about our scrum meetings, maybe with screenshots from Teams.
+![](https://github.com/WariDub/party-up/blob/main/project-files/SCRUMMeeting.Sprint3.png)
 
 # Mobbed code evidence
 ### todo
