@@ -1,5 +1,8 @@
-# Jira
-### Include screenshot of jira board
+# Stories
+All of our stories can be found on our Jira page [here.](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&atlOrigin=eyJpIjoiODA4ZDhmM2I5ZGUxNDZmYWIyZGM4MzEwNTQ5NWIyNWEiLCJwIjoiaiJ9).
+
+# BackLog and KanBan Board
+Our Backlog and Kanban board can be found [here.](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&atlOrigin=eyJpIjoiODA4ZDhmM2I5ZGUxNDZmYWIyZGM4MzEwNTQ5NWIyNWEiLCJwIjoiaiJ9). Our backlog can also be found in any of our forecast or sprint review spreadsheets under the backlog tab. Those spreadsheets can be found [here.](https://github.com/WariDub/party-up/tree/main/project-files)
 
 # Scrum meetings
 ![](https://github.com/WariDub/party-up/blob/main/project-files/SCRUMMeeting.Sprint3.png)
