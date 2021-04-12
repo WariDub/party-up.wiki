@@ -4,7 +4,10 @@ All of our stories can be found on our Jira page [here.](https://wardwilliams.at
 ## BackLog and KanBan Board
 Our Backlog and Kanban board can be found [here.](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&atlOrigin=eyJpIjoiODA4ZDhmM2I5ZGUxNDZmYWIyZGM4MzEwNTQ5NWIyNWEiLCJwIjoiaiJ9). Our backlog can also be found in any of our forecast or sprint review spreadsheets under the backlog tab. Those spreadsheets can be found [here.](https://github.com/WariDub/party-up/tree/main/project-files)
 
-##
+## Forecast
+Our sprint forecast can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%20Forecast%20-%20Sprint%203..xlsx)
+
+We believe that we can finish the project in this amount of time. All of the carried over tasks are great than half way completed, so those three should be easy to knock out. The rest will take some working together on, but we believe it is certainly possible to get it done. We are concerned about the routing however, since we haven't really attempted the routing just yet. We aren't sure how the whole project will do after routing is set up. So that might be something to anticipate causing a little backtracking.
 
 ## Scrum meetings
 ![](https://github.com/WariDub/party-up/blob/main/project-files/SCRUMMeeting.Sprint3.png)
