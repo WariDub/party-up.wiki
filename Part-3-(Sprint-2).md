@@ -52,6 +52,10 @@ For this code MOB we mostly worked on getting the various API's connected, and l
 
 This chart can also be found in the [End of Sprint Review for Sprint 2](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review%20-%20Sprint%202.xlsx).
 
+## End of Sprint Review
+Our end of sprint review, with the meeting notes embedded, can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review%20-%20Sprint%202.xlsx) The individual meeting notes, can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%202%20EOS%20Review%20Meeting%20Minutes.docx)
+
+
 ## Continuous Integration System
 TODO
 ## Continuous Deployment System
