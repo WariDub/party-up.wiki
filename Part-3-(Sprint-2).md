@@ -32,4 +32,15 @@ Justin Ross:
   What do you plan on doing today?
       To research further, and learn, how to create a search bar in REACT for the project.
   Do you have any obstacles?
-      My power has been going out due to weather, and I am not expereince in REACT so there is a bit of a learning curve there.
+      My power has been going out due to weather, and I am not experience in REACT so there is a bit of a learning curve there.
+
+## Sprint Backlog
+Our Jira Sprint Backlog can be found [here.](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?projectKey=WSE&rapidView=3&view=planning.nodetail&atlOrigin=eyJpIjoiMGYwY2QwZTRkMTY5NGI2YjhmMjRjNzljYTBkNWE3OWEiLCJwIjoiaiJ9). You can also see the same backlog in any of our sprint spreadsheets, which can be found [here.](https://github.com/WariDub/party-up/tree/main/project-files).
+
+
+
+## Continuous Integration System
+TODO
+## Continuous Deployment System
+TODO
+
