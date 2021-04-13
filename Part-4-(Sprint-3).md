@@ -21,6 +21,10 @@ This code session we worked on the tokens mostly. We had issues with how to corr
 ![](https://github.com/WariDub/party-up/blob/main/project-files/Burndown.Sprint3.png)
 
 This burndown chart can also be found in the [Sprint 3 Review.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%203%20EOS%20Review.xlsx)
+
+## Sprint Review
+The sprint review report can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%203%20EOS%20Review.xlsx), along with the end of sprint review meeting notes embedded in the file. The meeting notes can also be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%203%20EOS%20Review%20Meeting%20Minutes..docx)
+
 ## Continuous Deployment System Evidence
 TODO
 
