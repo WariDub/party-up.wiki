@@ -34,6 +34,8 @@ Visit the [Party-up Jira Page](https://wardwilliams.atlassian.net/secure/RapidBo
 Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/party-up/blob/main/project-files/Forecast-Sprint1.xlsx), or look at the [Party-up Jira Page](https://wardwilliams.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=WSE&view=detail&selectedIssue=WSE-30&atlOrigin=eyJpIjoiOTU2NjU4YWMwZWE3NDFjN2E2NmNiOTk0ZmQyOWRiYTEiLCJwIjoiaiJ9).
 
 ## Unit Tests and BDD-Test
+![](https://github.com/WariDub/party-up/blob/main/project-files/First10UnitTets.png)
+Our first 10 unit tests can also be found in the front end source file, under each component folder, [here.](https://github.com/WariDub/party-up/tree/main/party-up-frontend)
 
 ## UI mockups
 ![](https://github.com/WariDub/party-up/blob/main/project-files/party-up-home.png)
