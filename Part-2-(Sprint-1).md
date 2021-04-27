@@ -35,6 +35,7 @@ Go to the Backlog tab on the [Project Spreadsheet](https://github.com/WariDub/pa
 
 ## Unit Tests and BDD-Test
 ![](https://github.com/WariDub/party-up/blob/main/project-files/First10UnitTets.png)
+
 Our first 10 unit tests can also be found in the front end source file, under each component folder, [here.](https://github.com/WariDub/party-up/tree/main/party-up-frontend)
 
 ## UI mockups
