@@ -61,5 +61,7 @@ TODO
 ## Continuous Deployment System
 TODO
 ## Testing
-TODO
+![](https://github.com/WariDub/party-up/blob/main/project-files/SecondSetUnitTests.png)
+
+These 20 unit tests can also be found under our front end file, under each component file, which can be found [here.](https://github.com/WariDub/party-up/tree/main/party-up-frontend)
 
