@@ -56,10 +56,10 @@ This chart can also be found in the [End of Sprint Review for Sprint 2](https://
 Our end of sprint review, with the meeting notes embedded, can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/EOS%20Review%20-%20Sprint%202.xlsx) The individual meeting notes, can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%202%20EOS%20Review%20Meeting%20Minutes.docx)
 
 
-## Continuous Integration System
-TODO
-## Continuous Deployment System
-TODO
+## Continuous Integration and Deployment System
+![](https://github.com/WariDub/party-up/blob/main/project-files/Deployment%20and%20Integration%20Proof.png)
+The Yaml file, that contains the actions, can be found [here.](https://github.com/WariDub/party-up/blob/main/.github/workflows/node.js.yml)
+
 ## Testing
 ![](https://github.com/WariDub/party-up/blob/main/project-files/SecondSetUnitTests.png)
 
