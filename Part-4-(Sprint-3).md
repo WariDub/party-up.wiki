@@ -26,7 +26,7 @@ This burndown chart can also be found in the [Sprint 3 Review.](https://github.c
 The sprint review report can be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%203%20EOS%20Review.xlsx), along with the end of sprint review meeting notes embedded in the file. The meeting notes can also be found [here.](https://github.com/WariDub/party-up/blob/main/project-files/Sprint%203%20EOS%20Review%20Meeting%20Minutes..docx)
 
 ## Continuous Integration and Deployment System Evidence
-
+![](https://github.com/WariDub/party-up/blob/main/project-files/Deployment%20and%20Integration%20Proof.png)
 The YAML file, that contains the actions, can be found [here.](https://github.com/WariDub/party-up/blob/main/.github/workflows/node.js.yml)
 
 ## Testing Evidence
